@@ -29,18 +29,6 @@
 # Required packages (installed automatically via pacman if missing)
 #   readr, dplyr, purrr, fixest
 #
-# Run time
-#   A few seconds.
-#
-# Modelling choices
-#   - Standard errors are heteroskedasticity-robust (fixest "hetero", i.e. HC1).
-#   - With one instrument and robust SEs, the first-stage F-statistic is the
-#     squared robust t-statistic of the instrument.
-#   - The Anderson-Rubin CI inverts the heteroskedasticity-robust (HC0) AR
-#     test. With a single instrument the acceptance region solves a quadratic
-#     in beta_0, so the interval is computed in closed form.
-#   - The Lee et al. (2022) adjustment factor r(F) is linearly interpolated in
-#     Table 3, Panel A of the paper, as the problem set asks.
 ################################################################################
 
 if (!require("pacman")) install.packages("pacman")
